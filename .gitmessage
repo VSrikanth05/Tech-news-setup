@@ -1,0 +1,20 @@
+# <type>(<scope>): <subject>
+#
+# <body>
+#
+# <footer>
+
+# Type: feat, fix, docs, style, refactor, test, chore
+# Scope: component, page, api, auth, db, etc.
+# Subject: Brief description (50 chars max)
+# Body: Detailed explanation (wrap at 72 chars)
+# Footer: Breaking changes, issue references
+
+# Example:
+# feat(auth): add Google OAuth integration
+#
+# - Implement Google OAuth provider
+# - Add user profile creation
+# - Update authentication flow
+#
+# Closes #123
